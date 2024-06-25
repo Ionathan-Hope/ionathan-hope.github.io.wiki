@@ -1,1 +1,8 @@
-{{DISPLAYTITLE:[[Help:Introduction|Home]]}}
+[[Help:Introduction|
+
+
+Hello
+
+
+
+]]
