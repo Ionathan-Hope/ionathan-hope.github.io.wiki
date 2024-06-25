@@ -1,1 +1,1 @@
-#REDIRECT [[Help:Introduction]]
+{{DISPLAYTITLE:[[Help:Introduction|Home]]}}
